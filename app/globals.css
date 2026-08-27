@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --pink:#f63384; --dark:#18181b; --muted:#71717a; --line:#f3e4ec; --bg:#fff9fc; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; color:var(--dark); background:var(--bg); font-family:Inter,system-ui,sans-serif; }
+h1,h2,h3,h4 { font-family:"Plus Jakarta Sans",Inter,sans-serif; letter-spacing:-.035em; }
+button,input { font:inherit; }
+button { cursor:pointer; }
+button:focus-visible,a:focus-visible,input:focus-visible { outline:3px solid #f9a8d4; outline-offset:2px; }
+.card { background:rgba(255,255,255,.92); border:1px solid var(--line); box-shadow:0 14px 40px rgba(75,20,48,.055); border-radius:24px; }
+.pill { display:inline-flex; align-items:center; gap:7px; padding:7px 11px; border-radius:999px; font-size:12px; font-weight:700; }
+.btn { border:0; border-radius:14px; padding:11px 16px; font-weight:700; display:inline-flex; align-items:center; justify-content:center; gap:8px; transition:.2s ease; }
+.btn:hover { transform:translateY(-1px); }
+.btn-primary { background:linear-gradient(135deg,#f63384,#dc2778); color:white; box-shadow:0 9px 20px rgba(246,51,132,.22); }
+.btn-soft { background:#fff2f7; color:#d91b68; }
+.muted { color:var(--muted); }
+.grid-auto { display:grid; grid-template-columns:repeat(auto-fit,minmax(235px,1fr)); gap:18px; }
+.progress { height:8px; border-radius:99px; background:#f8e8f0; overflow:hidden; }
+.progress > i { display:block; height:100%; border-radius:inherit; background:linear-gradient(90deg,#f63384,#fb75ae); }
+.iconbox { width:42px; height:42px; border-radius:14px; display:grid; place-items:center; background:#fff2f7; color:#f63384; }
+.sparkle-bg { background:radial-gradient(circle at 80% 0%,#ffe4ef 0,transparent 34%),radial-gradient(circle at 0% 100%,#eee7ff 0,transparent 30%),#fff; }
+@media (max-width: 767px) { .card { border-radius:20px; } }
+@media (prefers-reduced-motion:reduce){ *{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important} }
